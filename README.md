@@ -56,6 +56,19 @@ Press `Ctrl+Q` to quit at any time.
 
 Hundreds of other commands and options are also available; see the documentation.
 
+### Fork Notes
+
+This fork ships with exactly two built-in themes:
+
+- `gruvbox-dark-medium` (default startup and reset theme)
+- `gruvbox-light-medium`
+
+To start in the light variant:
+
+    vd --theme=gruvbox-light-medium
+
+Keybindings are intentionally unchanged in this first pass.  The most likely follow-up candidates are `0` for `go-leftmost`, and a careful review of whether `i` should move to `edit-cell` despite its current `addcol-incr` assignment.
+
 ### Documentation
 
 * [VisiData documentation](https://visidata.org/docs)

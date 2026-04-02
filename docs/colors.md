@@ -99,18 +99,15 @@ Elements with `onclick` are displayed with `color_clickable`, which is by defaul
 
 A set of configured display elements and attributes may be packaged into a *theme*, which can be set as an option before VisiData starts (on the CLI or in .visidatarc), and can be changed with the `theme-input` command (in the menu under `View > Set theme`).
 
-By default VisiData uses a dark-mode color scheme and some suggestive Unicode characters.
-A few non-default themes are also packaged with VisiData:
+This fork uses `gruvbox-dark-medium` by default and resets to it when you use the `theme-default` command.
+The only built-in themes packaged with this fork are:
 
-- [`light`](https://github.com/saulpw/visidata/blob/develop/visidata/themes/light.py): light-mode color scheme
-- [`ascii8`](https://github.com/saulpw/visidata/blob/develop/visidata/themes/ascii8.py): ascii characters and basic 8-colors only
-- [`asciimono`](https://github.com/saulpw/visidata/blob/develop/visidata/themes/asciimono.py): ascii characters and default colors only
+- `gruvbox-dark-medium`: the default dark-medium Gruvbox palette
+- `gruvbox-light-medium`: the matching light-medium Gruvbox palette
 
-To use VisiData on a classic [DEC VT102](https://terminals-wiki.org/wiki/index.php/DEC_VT102) terminal:
+To start in the light variant:
 
-    vd --theme=asciimono
-
-[I would [love to know](https://github.com/saulpw/visidata/discussions/1533) of anyone using VisiData in such a lo-fi situation!]
+    vd --theme=gruvbox-light-medium
 
 ### Adding a new theme
 

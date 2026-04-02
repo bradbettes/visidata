@@ -137,7 +137,7 @@ vd.importSubmodules('visidata.loaders')
 
 def importFeatures():
     vd.importSubmodules('visidata.features')
-    vd.importSubmodules('visidata.themes')
+    vd.importModule('visidata.themes.gruvbox')
 
     import visidata.deprecated
 

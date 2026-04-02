@@ -101,7 +101,7 @@ inputLines = { 'save-sheet': 'jetsam.csv',  # save to some tmp file
                  'memo-aggregate': 'count',
                  'memo-cell': 'memoname',
                  'addcol-shell': '',
-                 'theme-input': 'light',
+                 'theme-input': 'gruvbox-light-medium',
                  'add-rows': '1',
                  'join-sheets-top2': 'append',
                  'join-sheets-all': 'append',

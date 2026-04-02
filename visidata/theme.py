@@ -3,7 +3,10 @@
 from visidata import vd, VisiData, Sheet, BaseSheet
 
 
-vd.option('theme', '', 'display/color theme to use')
+DEFAULT_THEME = 'gruvbox-dark-medium'
+
+
+vd.option('theme', DEFAULT_THEME, 'display/color theme to use')
 
 vd.themes = {}
 
@@ -38,7 +41,7 @@ def set_theme(obj, theme=''):
 
 
 BaseSheet.addCommand('', 'theme-input', 'vd.set_theme(chooseOne([dict(key=k) for k in themes.keys()], type="theme"))', 'choose from available themes')
-BaseSheet.addCommand('', 'theme-default', 'vd.set_theme()', 'reset theme to VisiData defaults')
+BaseSheet.addCommand('', 'theme-default', f'vd.set_theme("{DEFAULT_THEME}")', 'reset theme to the default Gruvbox theme')
 
 vd.addMenuItem('View', 'Set theme', 'choose', 'theme-input')
 vd.addMenuItem('View', 'Set theme', 'default', 'theme-default')
